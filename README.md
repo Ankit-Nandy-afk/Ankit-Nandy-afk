@@ -21,8 +21,8 @@ ankit@arch:~$ uname -r
 arch, btw
 
 ankit@arch:~$ cat .now
-shipping rust tools for linux
-learning how things break, so they can be fixed properly
+building kern, a programming language for linux and security
+maintaining wex, updates as time permits
 
 ankit@arch:~$ _
 ```
@@ -35,6 +35,21 @@ ankit@arch:~$ _
 
 <br><br>
 
+---
+
+<br>
+
+**currently building**
+
+<br>
+
+<a href="https://github.com/brRige/kern">
+  <img src="https://img.shields.io/badge/kern-0d1117?style=for-the-badge&logo=rust&logoColor=CE422B" alt="kern" />
+</a>
+
+<br><br>
+
+a fast programming language for linux system control and security work, written in rust
 
 <br><br>
 
@@ -42,7 +57,7 @@ ankit@arch:~$ _
 
 <br>
 
-**currently building**
+**shipped**
 
 <br>
 
@@ -53,6 +68,8 @@ ankit@arch:~$ _
 <br><br>
 
 a plug and play executor for `.exe` files on linux, written in rust
+<br>
+feature complete, with updates as time permits
 
 <br>
 
