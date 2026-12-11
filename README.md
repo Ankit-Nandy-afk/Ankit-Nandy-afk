@@ -49,7 +49,7 @@ ankit@arch:~$ _
 
 <br><br>
 
-a fast programming language for linux system control and security work, written in rust
+a fast programming language for linux system control and security work
 
 <br><br>
 
