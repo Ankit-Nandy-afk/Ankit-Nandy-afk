@@ -1,83 +1,93 @@
-<img align="right" src="dance.svg" width="130" alt="">
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=520&height=50&lines=ankit+nandy;i+write+rust+for+linux;i+read+binaries+for+fun;i+break+things+to+secure+them" alt="ankit nandy" />
-
+ 
+<img src="header.svg" width="800" alt="Ankit Nandy, retro terminal">
+ 
 <br>
-
-<img src="https://img.shields.io/badge/rust-0d1117?style=flat-square&logo=rust&logoColor=CE422B" />
-<img src="https://img.shields.io/badge/arch_linux-0d1117?style=flat-square&logo=archlinux&logoColor=1793D1" />
-<img src="https://img.shields.io/badge/neovim-0d1117?style=flat-square&logo=neovim&logoColor=57A143" />
-
+ 
+<img src="https://img.shields.io/badge/rust-0B1220?style=for-the-badge&logo=rust&logoColor=FF6FA5" alt="rust">
+<img src="https://img.shields.io/badge/arch_btw-0B1220?style=for-the-badge&logo=archlinux&logoColor=8BD5FF" alt="arch btw">
+<img src="https://img.shields.io/badge/neovim-0B1220?style=for-the-badge&logo=neovim&logoColor=8BD5FF" alt="neovim">
+ 
 </div>
-
-<br>
-
+ 
+<img align="right" src="dance.svg" width="130" alt="dancing ghost">
+ 
+### ♥ select your option, player 1
+ 
+<details>
+<summary><b>▶ whoami</b></summary>
+ 
 ```console
 ankit@arch:~$ whoami
-ankit nandy, open source systems and security
-
-ankit@arch:~$ uname -r
-arch, btw
-
-ankit@arch:~$ cat .now
+ankit nandy. professional breaker of my own setup.
+```
+</details>
+ 
+<details>
+<summary><b>▶ cat .now</b></summary>
+ 
+```console
 building kern, a programming language for linux and security
 maintaining wex, updates as time permits
-
-ankit@arch:~$ _
 ```
-
+</details>
+ 
+<details>
+<summary><b>▶ sudo make me a sandwich</b></summary>
+ 
+```console
+[sudo] password for ankit: ********
+error[E0382]: borrow of moved value: `sandwich`
+help: you already ate it
+```
+</details>
+ 
+<details>
+<summary><b>▶ how to exit vim</b></summary>
+<br>
+ 
+<details>
+<summary>are you sure?</summary>
+<br>
+ 
+<details>
+<summary>really sure?</summary>
+<br>
+ 
+`:q!` ...now go touch grass ♥
+ 
+</details>
+</details>
+</details>
+ 
+<br clear="right">
+ 
 <div align="center">
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=rust,py,ts,bash,postgres,docker,git,github&theme=dark" alt="stack" />
-
-<br><br>
-
----
-
-<br>
-
-**currently building**
-
-<br>
-
-<a href="https://github.com/brRige/kern">
-  <img src="https://img.shields.io/badge/kern-0d1117?style=for-the-badge&logo=rust&logoColor=CE422B" alt="kern" />
-</a>
-
-<br><br>
-
+ 
+### ⚔ inventory
+ 
+<img src="https://skillicons.dev/icons?i=rust,py,ts,bash,postgres,docker,git,github&theme=dark" alt="stack">
+ 
+### 🕹 current quest
+ 
+<a href="https://github.com/brRige/kern"><img src="https://img.shields.io/badge/KERN-FF6FA5?style=for-the-badge&logo=rust&logoColor=0B1220" alt="kern"></a>
+ 
 a fast programming language for linux system control and security work
-
+ 
+### 🏆 achievement unlocked
+ 
+<a href="https://github.com/brRige/wex"><img src="https://img.shields.io/badge/WEX-8BD5FF?style=for-the-badge&logo=rust&logoColor=0B1220" alt="wex"></a>
+ 
+plug and play `.exe` files on linux, written in rust<br>
+<i>windows: "you can't run me there." wex: "lol."</i>
+ 
+<img src="https://img.shields.io/github/stars/brRige/wex?style=flat-square&labelColor=0B1220&color=FF6FA5" alt="stars">
+<img src="https://img.shields.io/github/license/brRige/wex?style=flat-square&labelColor=0B1220&color=8BD5FF" alt="license">
+<img src="https://img.shields.io/github/last-commit/brRige/wex?style=flat-square&labelColor=0B1220&color=FF6FA5" alt="last commit">
+ 
 <br><br>
-
----
-
-<br>
-
-**shipped**
-
-<br>
-
-<a href="https://github.com/brRige/wex">
-  <img src="https://img.shields.io/badge/wex-0d1117?style=for-the-badge&logo=rust&logoColor=CE422B" alt="wex" />
-</a>
-
-<br><br>
-
-a plug and play executor for `.exe` files on linux, written in rust
-<br>
-feature complete, with updates as time permits
-
-<br>
-
-<img src="https://img.shields.io/github/stars/brRige/wex?style=flat-square&labelColor=0d1117&color=A78BFA" />
-<img src="https://img.shields.io/github/languages/top/brRige/wex?style=flat-square&labelColor=0d1117&color=CE422B" />
-<img src="https://img.shields.io/github/license/brRige/wex?style=flat-square&labelColor=0d1117&color=57A143" />
-<img src="https://img.shields.io/github/last-commit/brRige/wex?style=flat-square&labelColor=0d1117&color=1793D1" />
-
-<br><br>
-
+ 
+<a href="https://github.com/Ankit-Nandy-afk/Ankit-Nandy-afk/issues/new?title=F&body=paying+respects"><img src="https://img.shields.io/badge/press_F-to_pay_respects_to_my_sleep_schedule-FF6FA5?style=for-the-badge&labelColor=0B1220" alt="press F"></a>
+ 
 </div>
+ 
