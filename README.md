@@ -12,19 +12,17 @@
  
 <img align="right" src="dance.svg" width="130" alt="dancing ghost">
  
-### ♥ select your option, player 1
- 
 <details>
-<summary><b>▶ whoami</b></summary>
+<summary><b>whoami</b></summary>
  
 ```console
 ankit@arch:~$ whoami
-ankit nandy. professional breaker of my own setup.
+ankit nandy
 ```
 </details>
  
 <details>
-<summary><b>▶ cat .now</b></summary>
+<summary><b>cat .now</b></summary>
  
 ```console
 building kern, a programming language for linux and security
@@ -33,17 +31,7 @@ maintaining wex, updates as time permits
 </details>
  
 <details>
-<summary><b>▶ sudo make me a sandwich</b></summary>
- 
-```console
-[sudo] password for ankit: ********
-error[E0382]: borrow of moved value: `sandwich`
-help: you already ate it
-```
-</details>
- 
-<details>
-<summary><b>▶ how to exit vim</b></summary>
+<summary><b>how to exit vim</b></summary>
 <br>
  
 <details>
@@ -64,30 +52,24 @@ help: you already ate it
  
 <div align="center">
  
-###  inventory
+<img src="inventory.svg" width="800" alt="Inventory: Rust, Python, TypeScript, Bash, Postgres, Docker, Git, GitHub">
  
-<img src="https://skillicons.dev/icons?i=rust,py,ts,bash,postgres,docker,git,github&theme=dark" alt="stack">
- 
-###  current quest
+### building
  
 <a href="https://github.com/brRige/kern"><img src="https://img.shields.io/badge/KERN-FF6FA5?style=for-the-badge&logo=rust&logoColor=0B1220" alt="kern"></a>
  
 a fast programming language for linux system control and security work
  
-###  achievement unlocked
+### shipped
  
 <a href="https://github.com/brRige/wex"><img src="https://img.shields.io/badge/WEX-8BD5FF?style=for-the-badge&logo=rust&logoColor=0B1220" alt="wex"></a>
  
-plug and play `.exe` files on linux, written in rust<br>
-<i>windows: "you can't run me there." wex: "lol."</i>
+plug and play `.exe` files on linux, written in rust<br><br>
  
 <img src="https://img.shields.io/github/stars/brRige/wex?style=flat-square&labelColor=0B1220&color=FF6FA5" alt="stars">
 <img src="https://img.shields.io/github/license/brRige/wex?style=flat-square&labelColor=0B1220&color=8BD5FF" alt="license">
 <img src="https://img.shields.io/github/last-commit/brRige/wex?style=flat-square&labelColor=0B1220&color=FF6FA5" alt="last commit">
  
-<br><br>
- 
-<a href="https://github.com/Ankit-Nandy-afk/Ankit-Nandy-afk/issues/new?title=F&body=paying+respects"><img src="https://img.shields.io/badge/press_F-to_pay_respects_to_my_sleep_schedule-FF6FA5?style=for-the-badge&labelColor=0B1220" alt="press F"></a>
  
 </div>
  
