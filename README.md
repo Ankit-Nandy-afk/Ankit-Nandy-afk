@@ -64,17 +64,17 @@ help: you already ate it
  
 <div align="center">
  
-### ⚔ inventory
+###  inventory
  
 <img src="https://skillicons.dev/icons?i=rust,py,ts,bash,postgres,docker,git,github&theme=dark" alt="stack">
  
-### 🕹 current quest
+###  current quest
  
 <a href="https://github.com/brRige/kern"><img src="https://img.shields.io/badge/KERN-FF6FA5?style=for-the-badge&logo=rust&logoColor=0B1220" alt="kern"></a>
  
 a fast programming language for linux system control and security work
  
-### 🏆 achievement unlocked
+###  achievement unlocked
  
 <a href="https://github.com/brRige/wex"><img src="https://img.shields.io/badge/WEX-8BD5FF?style=for-the-badge&logo=rust&logoColor=0B1220" alt="wex"></a>
  
